@@ -1,7 +1,6 @@
 const Pet = require('../models/Pet'); // Ensure your Model file is named Pet.js
 
-// @desc    Get all pets
-// @route   GET /api/pets
+
 const getPets = async (req, res) => {
   try {
     const pets = await Pet.find({});
